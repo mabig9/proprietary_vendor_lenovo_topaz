@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<leaiModelConfiguration version="1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <vsrModels>
+        <!--   hevc codec section
+        -->
+        <model codec="hevc" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+	<model codec="hevc" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x540_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x540_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x544_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x544_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="hevc" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model>
+
+        <!--   av1 codec section
+        -->
+        <model codec="av1" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x540_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x540_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x544_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x544_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="av1" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <!--   vp9 codec section
+        -->
+        <model codec="vp9" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+	<model codec="vp9" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x540_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x540_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_960x544_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x544_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp9" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model>        
+
+        <!--   vp8 codec section
+        -->
+        <model codec="vp8" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/vp8_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/vp8_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/vp8_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/vp8_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/vp8_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/vp8_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/vp8_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+	<model codec="vp8" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/vp8_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/vp8_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/vp8_960x544_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x544_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/vp8_960x540_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x540_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/vp8_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/vp8_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="vp8" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/vp8_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model> 
+
+        <!--   avc codec section
+        -->
+        <model codec="avc" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/avc_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/avc_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/avc_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/avc_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/avc_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/avc_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/avc_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+	<model codec="avc" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/avc_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/avc_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/avc_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+		<model codec="avc" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/avc_960x540_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x540_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/avc_960x544_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_960x544_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/avc_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="avc" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/avc_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/hevc_av1_vp9_vp8_avc_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model> 
+
+        <!--   default codec section
+        -->
+        <model codec="default" iW="480" iH="208" oW="1920" oH="832">
+            <yModelPath>/vendor/etc/models/vsr/default_480x208_1920x832_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_480x208_1920x832_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="480" iH="272" oW="1920" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/default_480x272_1920x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_480x272_1920x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="640" iH="360" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/default_640x360_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_640x360_2560x1440_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="720" iH="544" oW="2880" oH="2176">
+            <yModelPath>/vendor/etc/models/vsr/default_720x544_2880x2176_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_720x544_2880x2176_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="768" iH="576" oW="3072" oH="2304">
+            <yModelPath>/vendor/etc/models/vsr/default_768x576_3072x2304_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_768x576_3072x2304_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="856" iH="480" oW="2568" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/default_856x480_2568x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_856x480_2568x1440_UV.tflite</uvModelPath>
+        </model>
+		<model codec="default" iW="864" iH="480" oW="3456" oH="1920">
+            <yModelPath>/vendor/etc/models/vsr/default_864x480_3456x1920_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_avc_864x480_3456x1920_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="864" iH="368" oW="2592" oH="1104">
+            <yModelPath>/vendor/etc/models/vsr/default_864x368_2592x1104_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_864x368_2592x1104_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="864" iH="488" oW="2592" oH="1464">
+            <yModelPath>/vendor/etc/models/vsr/default_864x488_2592x1464_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_864x488_2592x1464_UV.tflite</uvModelPath>
+        </model>
+		<model codec="default" iW="960" iH="540" oW="2880" oH="1620">
+            <yModelPath>/vendor/etc/models/vsr/default_960x540_2880x1620_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_960x540_2880x1620_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="960" iH="544" oW="2880" oH="1632">
+            <yModelPath>/vendor/etc/models/vsr/default_960x544_2880x1632_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_960x544_2880x1632_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="1024" iH="576" oW="3072" oH="1728">
+            <yModelPath>/vendor/etc/models/vsr/default_1024x576_3072x1728_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_1024x576_3072x1728_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="1280" iH="544" oW="2560" oH="1088">
+            <yModelPath>/vendor/etc/models/vsr/default_1280x544_2560x1088_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_1280x544_2560x1088_UV.tflite</uvModelPath>
+        </model>
+        <model codec="default" iW="1280" iH="720" oW="2560" oH="1440">
+            <yModelPath>/vendor/etc/models/vsr/default_1280x720_2560x1440_Y.tflite</yModelPath>
+            <uvModelPath>/vendor/etc/models/vsr/default_1280x720_2560x1440_UV.tflite</uvModelPath>
+        </model> 
+
+
+    </vsrModels>
+</leaiModelConfiguration>
